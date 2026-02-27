@@ -8,19 +8,9 @@
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div class="navbar">
-		<div class="logo">IPDDF - Gestão de Alunos</div>
-		<div class="user">Bem-vindo, Administrador</div>
-	</div>
-	<div class="sidebar">
-		<a href="#">Dashboard</a>
-		<a href="#">Alunos</a>
-		<a href="#">Turmas</a>
-		<a href="#">Professores</a>
-		<a href="#">Relatórios</a>
-		<a href="#">Configurações</a>
-		<a href="#">Sair</a>
-	</div>
+	<?php include "header.php"; ?>
+	<?php include "sidebar.php"; ?>
+
 	<div class="main">
 		<div class="card">
 			<div class="card-title">Visão Geral</div>

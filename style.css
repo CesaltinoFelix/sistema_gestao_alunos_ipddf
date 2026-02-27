@@ -81,3 +81,32 @@ body {
     color: #34495e;
     font-size: 1.1em;
 }
+
+.register-form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.register-form input, .register-form button, .register-form select{
+    height: 40px;
+}
+
+.register-form button {
+    width: max-content;
+    padding: 10px;
+    border: none;
+}
+
+.register-form button:nth-child(1){
+    background-color: #34495e;
+    color: white;
+
+}
+
+.register-form button:nth-child(2){
+    background-color: #ff0000;
+    color: white;
+}
+
+
